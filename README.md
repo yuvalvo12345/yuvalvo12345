@@ -8,11 +8,12 @@ I enjoy building software that combines algorithms, systems programming and prac
 
 | Project | Highlights |
 | --- | --- |
+| [SCADA Crisis Management — Hackathon Case Study](https://github.com/yuvalvo12345/scada-crisis-management) | Team leadership, Python, causal graphs, root-cause analysis and explainable risk scoring |
 | [Multithreaded TCP Client–Server](https://github.com/yuvalvo12345/cpp-client-server) | C++17, POSIX sockets, concurrent clients, thread synchronization, integration tests |
 | [Compiler Front End](https://github.com/yuvalvo12345/compiler-development) | C, Flex, Bison, lexical analysis, parsing and abstract syntax trees |
 | [8086 Assembly](https://github.com/yuvalvo12345/computer-architecture) | Prime checking, Caesar cipher, register-level programming and DOS I/O |
 
-I also led a team in a SCADA crisis-management hackathon and contributed to causal-graph modeling and risk scoring. My ongoing final-year research explores dynamic IDS rule updates using LLMs and Suricata.
+My ongoing final-year research explores dynamic IDS rule updates using LLMs and Suricata.
 
 ## Technical skills
 
